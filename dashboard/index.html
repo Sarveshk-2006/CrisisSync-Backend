@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CrisisSync Stage 2 Admin Dashboard — Real-time crisis monitoring, MQTT broker status, QoS engine, triage tracking, and BLE mesh visualization">
+  <title>CrisisSync — Stage 2 Network Intelligence Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <!-- ═══ Top Navigation Bar ═══ -->
+  <nav class="top-nav" id="topNav">
+    <div class="nav-brand">
+      <div class="brand-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          <path d="M12 8v4M12 16h.01"/>
+        </svg>
+      </div>
+      <span class="brand-text">CrisisSync</span>
+      <span class="brand-stage">STAGE 2</span>
+    </div>
+    <div class="nav-status">
+      <div class="status-indicator" id="systemStatus">
+        <span class="status-dot"></span>
+        <span class="status-text">Connecting...</span>
+      </div>
+      <div class="nav-clock" id="navClock">--:--:--</div>
+    </div>
+  </nav>
+
+  <!-- ═══ Main Content ═══ -->
+  <main class="dashboard-main">
+    <!-- Stats Row -->
+    <section class="stats-row" id="statsRow">
+      <div class="stat-card stat-critical" id="statCritical">
+        <div class="stat-icon">🔴</div>
+        <div class="stat-data">
+          <span class="stat-value" id="criticalCount">0</span>
+          <span class="stat-label">Critical Events</span>
+        </div>
+        <div class="stat-badge">QoS 2</div>
+      </div>
+      <div class="stat-card stat-high" id="statHigh">
+        <div class="stat-icon">🟠</div>
+        <div class="stat-data">
+          <span class="stat-value" id="highCount">0</span>
+          <span class="stat-label">High Priority</span>
+        </div>
+        <div class="stat-badge">QoS 1</div>
+      </div>
+      <div class="stat-card stat-normal" id="statNormal">
+        <div class="stat-icon">🟢</div>
+        <div class="stat-data">
+          <span class="stat-value" id="normalCount">0</span>
+          <span class="stat-label">Normal / Info</span>
+        </div>
+        <div class="stat-badge">QoS 0</div>
+      </div>
+      <div class="stat-card stat-mqtt" id="statMqtt">
+        <div class="stat-icon">📡</div>
+        <div class="stat-data">
+          <span class="stat-value" id="mqttClients">0</span>
+          <span class="stat-label">MQTT Clients</span>
+        </div>
+        <div class="stat-badge">Broker</div>
+      </div>
+      <div class="stat-card stat-ack" id="statAck">
+        <div class="stat-icon">✅</div>
+        <div class="stat-data">
+          <span class="stat-value" id="ackRate">0%</span>
+          <span class="stat-label">Ack Rate</span>
+        </div>
+        <div class="stat-badge">Staff</div>
+      </div>
+      <div class="stat-card stat-mesh" id="statMesh">
+        <div class="stat-icon">📶</div>
+        <div class="stat-data">
+          <span class="stat-value" id="meshPeers">0</span>
+          <span class="stat-label">Mesh Peers</span>
+        </div>
+        <div class="stat-badge">BLE</div>
+      </div>
+    </section>
+
+    <!-- Two-Column Layout -->
+    <div class="dashboard-grid">
+      <!-- Left Column: Event Feed -->
+      <section class="panel event-feed-panel" id="eventFeedPanel">
+        <div class="panel-header">
+          <h2>📋 Live Crisis Event Feed</h2>
+          <div class="panel-actions">
+            <button class="btn-icon" id="btnClearFeed" title="Clear feed">🗑️</button>
+            <button class="btn-icon" id="btnPauseFeed" title="Pause feed">⏸️</button>
+          </div>
+        </div>
+        <div class="event-feed" id="eventFeed">
+          <div class="feed-empty">
+            <div class="empty-icon">📡</div>
+            <p>Waiting for crisis events from Stage 1...</p>
+            <p class="empty-hint">Run <code>npm run simulate</code> to generate test events</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: System Panels -->
+      <div class="right-column">
+        <!-- QoS Engine Panel -->
+        <section class="panel qos-panel" id="qosPanel">
+          <div class="panel-header">
+            <h2>⚡ QoS Priority Engine</h2>
+          </div>
+          <div class="qos-queues">
+            <div class="queue-bar">
+              <span class="queue-label">CRITICAL (QoS 2)</span>
+              <div class="queue-track"><div class="queue-fill critical-fill" id="queueCritical" style="width: 0%"></div></div>
+              <span class="queue-count" id="queueCriticalCount">0</span>
+            </div>
+            <div class="queue-bar">
+              <span class="queue-label">HIGH (QoS 1)</span>
+              <div class="queue-track"><div class="queue-fill high-fill" id="queueHigh" style="width: 0%"></div></div>
+              <span class="queue-count" id="queueHighCount">0</span>
+            </div>
+            <div class="queue-bar">
+              <span class="queue-label">NORMAL (QoS 0)</span>
+              <div class="queue-track"><div class="queue-fill normal-fill" id="queueNormal" style="width: 0%"></div></div>
+              <span class="queue-count" id="queueNormalCount">0</span>
+            </div>
+          </div>
+          <div class="qos-stats" id="qosStats">
+            <span>Processed: <strong id="qosProcessed">0</strong></span>
+            <span>Throttled: <strong id="qosThrottled">0</strong></span>
+            <span>QoS 2 Guaranteed: <strong id="qos2Count">0</strong></span>
+          </div>
+        </section>
+
+        <!-- BLE Mesh Panel -->
+        <section class="panel mesh-panel" id="meshPanel">
+          <div class="panel-header">
+            <h2>📶 BLE Mesh Network</h2>
+            <div class="panel-actions">
+              <button class="btn-sm btn-danger" id="btnWifiDown">Simulate Wi-Fi Down</button>
+              <button class="btn-sm btn-success" id="btnWifiRestore">Restore Wi-Fi</button>
+            </div>
+          </div>
+          <div class="mesh-grid" id="meshGrid">
+            <!-- Populated by JS -->
+          </div>
+          <div class="mesh-stats">
+            <span>Wi-Fi: <strong id="meshWifi" class="status-on">ONLINE</strong></span>
+            <span>Store-Forward Queue: <strong id="meshQueue">0</strong></span>
+            <span>Broadcasts: <strong id="meshBroadcasts">0</strong></span>
+          </div>
+        </section>
+
+        <!-- Acknowledgement Panel -->
+        <section class="panel ack-panel" id="ackPanel">
+          <div class="panel-header">
+            <h2>👥 Staff Acknowledgements</h2>
+          </div>
+          <div class="ack-list" id="ackList">
+            <div class="ack-empty">No pending acknowledgements</div>
+          </div>
+        </section>
+
+        <!-- Escalation Log -->
+        <section class="panel escalation-panel" id="escalationPanel">
+          <div class="panel-header">
+            <h2>🚨 External Escalations</h2>
+          </div>
+          <div class="escalation-list" id="escalationList">
+            <div class="esc-empty">No escalations triggered</div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

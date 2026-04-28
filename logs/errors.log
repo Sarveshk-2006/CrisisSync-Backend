@@ -1,0 +1,51 @@
+[2026-04-26 14:53:59.084] [ERROR   ] ❌ CRITICAL: Task Evacuate assigned zone immediately for event EVT-4CDAC4E2 unacknowledged after 3 attempts
+[2026-04-26 14:53:59.084] [ERROR   ] ❌ CRITICAL: Task Seal exits and manage evacuation flow for event EVT-4CDAC4E2 unacknowledged after 3 attempts
+[2026-04-26 14:53:59.084] [ERROR   ] ❌ CRITICAL: Task Coordinate response and liaise with fire department for event EVT-4CDAC4E2 unacknowledged after 3 attempts
+[2026-04-26 14:53:59.085] [ERROR   ] ❌ CRITICAL: Task Attend to medical emergency for event EVT-A394600B unacknowledged after 3 attempts
+[2026-04-26 14:53:59.085] [ERROR   ] ❌ CRITICAL: Task Assist doctor with emergency for event EVT-A394600B unacknowledged after 3 attempts
+[2026-04-26 14:54:04.087] [ERROR   ] ❌ CRITICAL: Task Initiate campus lockdown for event EVT-4EF2A3C6 unacknowledged after 3 attempts
+[2026-04-26 14:54:04.087] [ERROR   ] ❌ CRITICAL: Task Secure classroom — lockdown protocol for event EVT-4EF2A3C6 unacknowledged after 3 attempts
+[2026-04-26 14:54:04.087] [ERROR   ] ❌ CRITICAL: Task Coordinate with police for event EVT-4EF2A3C6 unacknowledged after 3 attempts
+[2026-04-26 14:54:04.087] [ERROR   ] ❌ CRITICAL: Task Emergency equipment repair for event EVT-AFC984D8 unacknowledged after 3 attempts
+[2026-04-26 14:54:04.087] [ERROR   ] ❌ CRITICAL: Task Switch to manual protocols for event EVT-AFC984D8 unacknowledged after 3 attempts
+[2026-04-26 14:54:09.102] [ERROR   ] ❌ CRITICAL: Task Reroute crowd and open secondary exits for event EVT-51DCA48A unacknowledged after 3 attempts
+[2026-04-26 14:54:09.102] [ERROR   ] ❌ CRITICAL: Task Manage crowd pressure points for event EVT-51DCA48A unacknowledged after 3 attempts
+[2026-04-26 14:54:09.102] [ERROR   ] ❌ CRITICAL: Task Perimeter control for event EVT-51DCA48A unacknowledged after 3 attempts
+[2026-04-26 14:54:09.102] [ERROR   ] ❌ CRITICAL: Task Stand by for injuries for event EVT-51DCA48A unacknowledged after 3 attempts
+[2026-04-26 14:54:14.117] [ERROR   ] ❌ CRITICAL: Task Establish exclusion zone for event EVT-04254F76 unacknowledged after 3 attempts
+[2026-04-26 14:54:14.118] [ERROR   ] ❌ CRITICAL: Task Evacuate non-essential personnel for event EVT-04254F76 unacknowledged after 3 attempts
+[2026-04-27 02:12:34.081] [ERROR   ] MQTT publisher error: read ECONNRESET
+[2026-04-27 10:31:35.045] [ERROR   ] MQTT publisher error: read ECONNRESET
+[2026-04-27 12:20:40.640] [ERROR   ] MQTT publisher error: read ECONNRESET
+[2026-04-27 22:27:15.706] [ERROR   ] ❌ CRITICAL: Task Evacuate assigned zone immediately for event EVT-0EC0E26B unacknowledged after 3 attempts
+[2026-04-27 22:27:15.707] [ERROR   ] ❌ CRITICAL: Task Seal exits and manage evacuation flow for event EVT-0EC0E26B unacknowledged after 3 attempts
+[2026-04-27 22:27:15.708] [ERROR   ] ❌ CRITICAL: Task Coordinate response and liaise with fire department for event EVT-0EC0E26B unacknowledged after 3 attempts
+[2026-04-27 22:27:15.709] [ERROR   ] ❌ CRITICAL: Task Attend to medical emergency for event EVT-0ECEAC37 unacknowledged after 3 attempts
+[2026-04-27 22:27:15.709] [ERROR   ] ❌ CRITICAL: Task Assist doctor with emergency for event EVT-0ECEAC37 unacknowledged after 3 attempts
+[2026-04-27 22:27:20.739] [ERROR   ] ❌ CRITICAL: Task Initiate campus lockdown for event EVT-F4DCCAED unacknowledged after 3 attempts
+[2026-04-27 22:27:20.740] [ERROR   ] ❌ CRITICAL: Task Secure classroom — lockdown protocol for event EVT-F4DCCAED unacknowledged after 3 attempts
+[2026-04-27 22:27:20.740] [ERROR   ] ❌ CRITICAL: Task Coordinate with police for event EVT-F4DCCAED unacknowledged after 3 attempts
+[2026-04-27 22:27:20.740] [ERROR   ] ❌ CRITICAL: Task Emergency equipment repair for event EVT-325E72B1 unacknowledged after 3 attempts
+[2026-04-27 22:27:20.741] [ERROR   ] ❌ CRITICAL: Task Switch to manual protocols for event EVT-325E72B1 unacknowledged after 3 attempts
+[2026-04-27 22:27:25.785] [ERROR   ] ❌ CRITICAL: Task Reroute crowd and open secondary exits for event EVT-20610A29 unacknowledged after 3 attempts
+[2026-04-27 22:27:25.786] [ERROR   ] ❌ CRITICAL: Task Manage crowd pressure points for event EVT-20610A29 unacknowledged after 3 attempts
+[2026-04-27 22:27:25.786] [ERROR   ] ❌ CRITICAL: Task Perimeter control for event EVT-20610A29 unacknowledged after 3 attempts
+[2026-04-27 22:27:25.787] [ERROR   ] ❌ CRITICAL: Task Stand by for injuries for event EVT-20610A29 unacknowledged after 3 attempts
+[2026-04-27 22:27:30.888] [ERROR   ] ❌ CRITICAL: Task Establish exclusion zone for event EVT-E14D5886 unacknowledged after 3 attempts
+[2026-04-27 22:27:30.888] [ERROR   ] ❌ CRITICAL: Task Evacuate non-essential personnel for event EVT-E14D5886 unacknowledged after 3 attempts
+[2026-04-27 23:07:08.984] [ERROR   ] ❌ CRITICAL: Task Evacuate assigned zone immediately for event 9c704867-59a4-4f31-8496-d6116ec370ff unacknowledged after 3 attempts
+[2026-04-27 23:07:08.985] [ERROR   ] ❌ CRITICAL: Task Seal exits and manage evacuation flow for event 9c704867-59a4-4f31-8496-d6116ec370ff unacknowledged after 3 attempts
+[2026-04-27 23:07:08.986] [ERROR   ] ❌ CRITICAL: Task Coordinate response and liaise with fire department for event 9c704867-59a4-4f31-8496-d6116ec370ff unacknowledged after 3 attempts
+[2026-04-27 23:57:08.628] [ERROR   ] ❌ CRITICAL: Task Evacuate assigned zone immediately for event app-1777314305106-civf unacknowledged after 3 attempts
+[2026-04-27 23:57:08.630] [ERROR   ] ❌ CRITICAL: Task Seal exits and manage evacuation flow for event app-1777314305106-civf unacknowledged after 3 attempts
+[2026-04-27 23:57:08.631] [ERROR   ] ❌ CRITICAL: Task Coordinate response and liaise with fire department for event app-1777314305106-civf unacknowledged after 3 attempts
+[2026-04-28 01:04:32.434] [ERROR   ] ❌ CRITICAL: Task Evacuate assigned zone immediately for event a8ccbcd2-6045-41d6-a2e4-d304b52e3e94 unacknowledged after 3 attempts
+[2026-04-28 01:04:32.436] [ERROR   ] ❌ CRITICAL: Task Seal exits and manage evacuation flow for event a8ccbcd2-6045-41d6-a2e4-d304b52e3e94 unacknowledged after 3 attempts
+[2026-04-28 01:04:32.439] [ERROR   ] ❌ CRITICAL: Task Coordinate response and liaise with fire department for event a8ccbcd2-6045-41d6-a2e4-d304b52e3e94 unacknowledged after 3 attempts
+[2026-04-28 01:17:38.692] [ERROR   ] ❌ CRITICAL: Task Provide immediate first aid for event 9581ce5a-5caf-405b-a74d-c7dac992ee35 unacknowledged after 3 attempts
+[2026-04-28 16:52:20.967] [ERROR   ] ❌ CRITICAL: Task Evacuate assigned zone immediately for event b78d8f6f-c61f-4ff2-85de-b05ed4fe2eb7 unacknowledged after 3 attempts
+[2026-04-28 16:52:20.968] [ERROR   ] ❌ CRITICAL: Task Seal exits and manage evacuation flow for event b78d8f6f-c61f-4ff2-85de-b05ed4fe2eb7 unacknowledged after 3 attempts
+[2026-04-28 16:52:20.968] [ERROR   ] ❌ CRITICAL: Task Coordinate response and liaise with fire department for event b78d8f6f-c61f-4ff2-85de-b05ed4fe2eb7 unacknowledged after 3 attempts
+[2026-04-28 22:44:11.161] [ERROR   ] ❌ CRITICAL: Task Evacuate assigned zone immediately for event b5f526e4-cf5b-4708-a3e1-3f3eb3f70344 unacknowledged after 3 attempts
+[2026-04-28 22:44:11.163] [ERROR   ] ❌ CRITICAL: Task Seal exits and manage evacuation flow for event b5f526e4-cf5b-4708-a3e1-3f3eb3f70344 unacknowledged after 3 attempts
+[2026-04-28 22:44:11.164] [ERROR   ] ❌ CRITICAL: Task Coordinate response and liaise with fire department for event b5f526e4-cf5b-4708-a3e1-3f3eb3f70344 unacknowledged after 3 attempts

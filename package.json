@@ -1,0 +1,35 @@
+{
+  "name": "crisissync-stage2",
+  "version": "2.0.0",
+  "description": "CrisisSync Stage 2 — Network Intelligence Layer: MQTT routing, QoS prioritisation, Edge AI triage, Role dispatch",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "simulate": "node test/simulate-stage1.js",
+    "test": "node test/test-dispatch.js"
+  },
+  "keywords": [
+    "mqtt",
+    "crisis-management",
+    "iot",
+    "edge-ai",
+    "ble-mesh",
+    "qos",
+    "pub-sub",
+    "websocket"
+  ],
+  "author": "CrisisSync Team",
+  "license": "MIT",
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ioredis": "^5.4.2",
+    "mqtt": "^5.10.4",
+    "uuid": "^11.1.0",
+    "winston": "^3.17.0",
+    "ws": "^8.18.1"
+  }
+}
