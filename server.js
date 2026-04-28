@@ -80,10 +80,6 @@ app.get('/', (req, res) => {
     }
   });
 });
-      topicSchema: 'crisis/{sector}/{zone}/{type}/{severity}',
-    },
-  });
-});
 
 const httpServer = http.createServer(app);
 
